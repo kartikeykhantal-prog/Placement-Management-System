@@ -1,0 +1,1 @@
+Student notifications for placement updates, interview schedules, and application status.
