@@ -5,3 +5,4 @@ Remote update: Placement Management System project maintained using GitHub colla
 
 Latest project update.
 Project Status: Feature branch version
+Conflict Demo: feature version
