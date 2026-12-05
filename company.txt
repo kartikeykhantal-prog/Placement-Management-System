@@ -5,3 +5,6 @@ Company Name: Infosys
 Job Role: Software Engineer
 Minimum CGPA: 7.0
 Required Department: Computer Science
+
+Job Location: Bengaluru
+Job Type: Full-time
