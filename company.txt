@@ -1,0 +1,7 @@
+Company Management Module
+
+Company ID: CMP101
+Company Name: Infosys
+Job Role: Software Engineer
+Minimum CGPA: 7.0
+Required Department: Computer Science
