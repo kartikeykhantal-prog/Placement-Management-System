@@ -1,0 +1,7 @@
+Placement Application Module
+
+Application ID: APP101
+Student ID: STU101
+Company ID: CMP101
+Application Status: Submitted
+Eligibility Verification: Pending
