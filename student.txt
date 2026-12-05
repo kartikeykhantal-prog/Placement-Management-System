@@ -4,4 +4,4 @@ Student ID: STU101
 Name: Rahul Sharma
 Department: Computer Science
 CGPA: 8.2
-Eligibility Status: Pending
+Eligibility Status: Eligible
