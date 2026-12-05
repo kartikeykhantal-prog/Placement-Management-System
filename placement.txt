@@ -13,3 +13,4 @@ Interview Mode: Online
 
 Eligibility Validation: Enabled
 Application Status: Shortlisted
+Validation Fix: Corrected CGPA boundary comparison
