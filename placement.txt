@@ -12,3 +12,4 @@ Interview Status: Scheduled
 Interview Mode: Online
 
 Eligibility Validation: Enabled
+Application Status: Shortlisted
