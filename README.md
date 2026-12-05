@@ -1,4 +1,4 @@
-# College Placement Management System
+# College Placement Management System - Student Portal
 
 A centralized system designed to manage college placement activities.
 
