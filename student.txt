@@ -5,3 +5,6 @@ Name: Rahul Sharma
 Department: Computer Science and Engineering
 CGPA: 8.5
 Eligibility Status: Eligible
+
+Email: rahul.sharma@example.com
+Phone: 9876543210
