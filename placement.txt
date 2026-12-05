@@ -5,3 +5,8 @@ Student ID: STU101
 Company ID: CMP101
 Application Status: Submitted
 Eligibility Verification: Pending
+
+Review Status: Under Review
+Reviewed By: Placement Officer
+Interview Status: Scheduled
+Interview Mode: Online
