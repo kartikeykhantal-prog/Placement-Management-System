@@ -1,1 +1,2 @@
 Base content for reset demonstration.
+Soft reset test.
