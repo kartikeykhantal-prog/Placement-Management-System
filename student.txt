@@ -8,3 +8,4 @@ Eligibility Status: Eligible
 
 Email: rahul.sharma@example.com
 Phone: 9876543210
+Academic Year: 2026-2027
